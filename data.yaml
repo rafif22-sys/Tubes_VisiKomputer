@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['bus', 'car', 'truck']
+
+roboflow:
+  workspace: visikomputer-87uc1
+  project: deteksi-kendaraan-jalan-tol
+  version: 14
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/visikomputer-87uc1/deteksi-kendaraan-jalan-tol/dataset/14
